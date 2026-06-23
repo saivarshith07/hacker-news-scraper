@@ -1,0 +1,20 @@
+{
+  "name": "hacker-news-scraper",
+  "version": "1.0.0",
+  "description": "Real-time Hacker News scraper: scrapes the newest stories with Puppeteer, stores them in MySQL, and streams live updates to clients over WebSockets (with a REST API too).",
+  "license": "ISC",
+  "author": "Sai Varshith Pachipulusu <saivarshith07012001@gmail.com>",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0",
+    "node-cron": "^3.0.3",
+    "puppeteer": "^24.1.0",
+    "ws": "^8.18.0"
+  }
+}
